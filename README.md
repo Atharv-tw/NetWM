@@ -2,6 +2,8 @@
 
 **SIH 2026 · Problem Statement 26153 (NTRO) · AI based Network Attack Forecasting from Network Traffic Data**
 
+**[Watch the demo](https://youtu.be/9HpoNZa3afw)**
+
 NetWM learns the *dynamics* of a network: how its state evolves from one time window to the next. It
 does not classify flows one at a time. It turns traffic (flow CSVs or raw PCAPs) into a state `S_t` per
 60 s window and learns `P(S_{t+1} | S_t)` with a Transformer encoder and an RSSM latent. It then rolls
